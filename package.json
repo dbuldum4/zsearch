@@ -16,7 +16,7 @@
     "bench": "bun run scripts/bench.ts"
   },
   "engines": {
-    "bun": ">=1.4.4"
+    "bun": ">=1.4.5"
   },
   "os": [
     "darwin",
@@ -33,5 +33,12 @@
   "devDependencies": {
     "@types/bun": "^1.4.2",
     "typescript": "5"
+  },
+  "overrides": {
+    "glob": "^14.0.9",
+    "minimatch": "^11.0.17",
+    "semver": "^6.3.2",
+    "seroval": "^1.6.11",
+    "seroval-plugins": "^1.6.8"
   }
 }
